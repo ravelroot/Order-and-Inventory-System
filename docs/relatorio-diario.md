@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 28/11/2026 às 17:14 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 29/11/2026 às 17:38 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -25,46 +25,50 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 252.488,55 |
-| Pedidos faturados | 118 |
-| Ticket médio | R$ 2.139,73 |
-| Estoque a preço de custo | R$ 299.855,86 |
-| Unidades em estoque | 3.029 |
+| Faturamento do mês | R$ 210.348,17 |
+| Pedidos faturados | 113 |
+| Ticket médio | R$ 1.861,49 |
+| Estoque a preço de custo | R$ 275.966,97 |
+| Unidades em estoque | 2.845 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 4 |
-| Confirmado | 5 |
-| Separado | 3 |
-| Faturado | 2 |
-| Enviado | 7 |
-| Entregue | 301 |
-| Cancelado | 28 |
+| Rascunho | 7 |
+| Confirmado | 2 |
+| Separado | 6 |
+| Faturado | 1 |
+| Enviado | 8 |
+| Entregue | 290 |
+| Cancelado | 36 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. Premium cinza | 56 | R$ 51.856,27 | 49,5% |
-| Jogo de panelas 5 peças | 78 | R$ 28.710,36 | 45,2% |
-| Memória RAM 16 GB | 47 | R$ 16.551,29 | 41,8% |
-| Memória RAM 16 GB Plus azul | 58 | R$ 16.335,04 | 33,1% |
-| Faqueiro inox 24 peças | 135 | R$ 15.958,69 | 49,6% |
+| Caixa de som portátil | 47 | R$ 22.010,48 | 39,3% |
+| Memória RAM 16 GB | 63 | R$ 20.800,39 | 47,3% |
+| Teclado mecânico ABNT2 | 53 | R$ 20.303,40 | 28,4% |
+| Power bank 10000 mAh | 76 | R$ 13.258,31 | 38,3% |
+| Webcam Full HD | 54 | R$ 11.997,00 | 30,8% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Memória RAM 16 GB Plus azul | Acaba antes da reposição | 3 | 2 dias | 47 |
-| Caixa de som portátil | Acaba antes da reposição | 3 | 4 dias | 35 |
+| Fita isolante rolo | Acaba antes da reposição | 5 | 2 dias | 74 |
+| Mouse sem fio Pro branco | Acaba antes da reposição | 3 | 2 dias | 65 |
+| Teclado mecânico ABNT2 | Acaba antes da reposição | 1 | 1 dias | 43 |
+| Toalha de banho | Acaba antes da reposição | 3 | 2 dias | 37 |
+| Suporte para notebook | Acaba antes da reposição | 3 | 3 dias | 32 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
 | 28/11/2026 | 81/81 | R$ 252.488,55 | 118 | 7 |
 | 27/11/2026 | 81/81 | R$ 166.849,25 | 105 | 7 |
 | 26/11/2026 | 81/81 | R$ 161.629,50 | 94 | 7 |
@@ -94,4 +98,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 30/10/2026 | 81/81 | R$ 235.422,86 | 118 | 7 |
 | 29/10/2026 | 81/81 | R$ 192.779,47 | 122 | 7 |
 | 28/10/2026 | 81/81 | R$ 168.154,82 | 109 | 6 |
-| 27/10/2026 | 81/81 | R$ 248.082,31 | 111 | 6 |
