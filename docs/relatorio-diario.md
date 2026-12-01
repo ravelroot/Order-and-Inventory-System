@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 29/11/2026 às 17:38 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 30/11/2026 às 23:24 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,55 +19,57 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 10,0 s |
+| Duração | 7,6 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 210.348,17 |
-| Pedidos faturados | 113 |
-| Ticket médio | R$ 1.861,49 |
-| Estoque a preço de custo | R$ 275.966,97 |
-| Unidades em estoque | 2.845 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 262.684,32 |
+| Pedidos faturados | 125 |
+| Ticket médio | R$ 2.101,47 |
+| Estoque a preço de custo | R$ 255.887,96 |
+| Unidades em estoque | 2.853 |
+| Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 7 |
-| Confirmado | 2 |
-| Separado | 6 |
+| Rascunho | 3 |
+| Confirmado | 1 |
+| Separado | 2 |
 | Faturado | 1 |
-| Enviado | 8 |
+| Enviado | 18 |
 | Entregue | 290 |
-| Cancelado | 36 |
+| Cancelado | 35 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Caixa de som portátil | 47 | R$ 22.010,48 | 39,3% |
-| Memória RAM 16 GB | 63 | R$ 20.800,39 | 47,3% |
-| Teclado mecânico ABNT2 | 53 | R$ 20.303,40 | 28,4% |
-| Power bank 10000 mAh | 76 | R$ 13.258,31 | 38,3% |
-| Webcam Full HD | 54 | R$ 11.997,00 | 30,8% |
+| Fone de ouvido Bluetooth | 79 | R$ 23.720,44 | 43,7% |
+| Webcam Full HD Essencial | 78 | R$ 20.048,73 | 52,7% |
+| Jogo de panelas 5 peças | 54 | R$ 18.561,00 | 52,7% |
+| SSD 480 GB Premium cinza | 82 | R$ 16.948,81 | 42,1% |
+| Monitor LED 24 pol. | 16 | R$ 16.139,20 | 49,1% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Fita isolante rolo | Acaba antes da reposição | 5 | 2 dias | 74 |
-| Mouse sem fio Pro branco | Acaba antes da reposição | 3 | 2 dias | 65 |
-| Teclado mecânico ABNT2 | Acaba antes da reposição | 1 | 1 dias | 43 |
-| Toalha de banho | Acaba antes da reposição | 3 | 2 dias | 37 |
-| Suporte para notebook | Acaba antes da reposição | 3 | 3 dias | 32 |
+| Marca-texto cx 6 | Acaba antes da reposição | 31 | 3 dias | 210 |
+| Toalha de banho | Acaba antes da reposição | 6 | 2 dias | 76 |
+| Faqueiro inox 24 peças | Acaba antes da reposição | 5 | 2 dias | 75 |
+| Fone de ouvido Bluetooth | Acaba antes da reposição | 5 | 2 dias | 63 |
+| Suporte para notebook | Acaba antes da reposição | 5 | 3 dias | 55 |
+| Lápis de cor 36 cores | Acaba antes da reposição | 21 | 11 dias | 45 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
 | 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
 | 28/11/2026 | 81/81 | R$ 252.488,55 | 118 | 7 |
 | 27/11/2026 | 81/81 | R$ 166.849,25 | 105 | 7 |
@@ -97,4 +99,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 31/10/2026 | 81/81 | R$ 159.235,44 | 113 | 7 |
 | 30/10/2026 | 81/81 | R$ 235.422,86 | 118 | 7 |
 | 29/10/2026 | 81/81 | R$ 192.779,47 | 122 | 7 |
-| 28/10/2026 | 81/81 | R$ 168.154,82 | 109 | 6 |
