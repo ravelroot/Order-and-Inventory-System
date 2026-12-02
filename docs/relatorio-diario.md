@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 30/11/2026 às 23:24 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 02/12/2026 às 07:58 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,17 +19,17 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 7,6 s |
+| Duração | 9,6 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 262.684,32 |
-| Pedidos faturados | 125 |
-| Ticket médio | R$ 2.101,47 |
-| Estoque a preço de custo | R$ 255.887,96 |
-| Unidades em estoque | 2.853 |
+| Faturamento do mês | R$ 129,00 |
+| Pedidos faturados | 1 |
+| Ticket médio | R$ 129,00 |
+| Estoque a preço de custo | R$ 204.262,63 |
+| Unidades em estoque | 2.877 |
 | Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
@@ -37,38 +37,34 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Etapa | Pedidos |
 |---|---:|
 | Rascunho | 3 |
-| Confirmado | 1 |
+| Confirmado | 4 |
 | Separado | 2 |
 | Faturado | 1 |
-| Enviado | 18 |
-| Entregue | 290 |
-| Cancelado | 35 |
+| Enviado | 3 |
+| Entregue | 310 |
+| Cancelado | 25 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Fone de ouvido Bluetooth | 79 | R$ 23.720,44 | 43,7% |
-| Webcam Full HD Essencial | 78 | R$ 20.048,73 | 52,7% |
-| Jogo de panelas 5 peças | 54 | R$ 18.561,00 | 52,7% |
-| SSD 480 GB Premium cinza | 82 | R$ 16.948,81 | 42,1% |
-| Monitor LED 24 pol. | 16 | R$ 16.139,20 | 49,1% |
+| Jogo de panelas 5 peças | 35 | R$ 19.304,70 | 34,7% |
+| Webcam Full HD Compacto branco | 119 | R$ 17.961,84 | 47,4% |
+| Smartwatch esportivo | 38 | R$ 15.299,14 | 53,7% |
+| SSD 480 GB | 71 | R$ 13.404,04 | 52,2% |
+| Monitor LED 24 pol. Pro preto | 15 | R$ 12.036,00 | 42,5% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Marca-texto cx 6 | Acaba antes da reposição | 31 | 3 dias | 210 |
-| Toalha de banho | Acaba antes da reposição | 6 | 2 dias | 76 |
-| Faqueiro inox 24 peças | Acaba antes da reposição | 5 | 2 dias | 75 |
-| Fone de ouvido Bluetooth | Acaba antes da reposição | 5 | 2 dias | 63 |
-| Suporte para notebook | Acaba antes da reposição | 5 | 3 dias | 55 |
-| Lápis de cor 36 cores | Acaba antes da reposição | 21 | 11 dias | 45 |
+| Parafusadeira a bateria | Acaba antes da reposição | 3 | 11 dias | 25 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 02/12/2026 | 81/81 | R$ 129,00 | 1 | 6 |
 | 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
 | 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
 | 28/11/2026 | 81/81 | R$ 252.488,55 | 118 | 7 |
@@ -98,4 +94,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 01/11/2026 | 81/81 | R$ 0,00 | 0 | 6 |
 | 31/10/2026 | 81/81 | R$ 159.235,44 | 113 | 7 |
 | 30/10/2026 | 81/81 | R$ 235.422,86 | 118 | 7 |
-| 29/10/2026 | 81/81 | R$ 192.779,47 | 122 | 7 |
