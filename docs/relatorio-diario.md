@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 02/12/2026 às 07:58 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 03/12/2026 às 12:07 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,51 +19,56 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 9,6 s |
+| Duração | 8,0 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 129,00 |
-| Pedidos faturados | 1 |
-| Ticket médio | R$ 129,00 |
-| Estoque a preço de custo | R$ 204.262,63 |
-| Unidades em estoque | 2.877 |
-| Produtos abaixo do mínimo | 6 |
+| Faturamento do mês | R$ 3.629,09 |
+| Pedidos faturados | 5 |
+| Ticket médio | R$ 725,82 |
+| Estoque a preço de custo | R$ 254.808,12 |
+| Unidades em estoque | 2.864 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 3 |
-| Confirmado | 4 |
-| Separado | 2 |
-| Faturado | 1 |
-| Enviado | 3 |
-| Entregue | 310 |
-| Cancelado | 25 |
+| Rascunho | 7 |
+| Confirmado | 5 |
+| Separado | 3 |
+| Faturado | 3 |
+| Enviado | 9 |
+| Entregue | 292 |
+| Cancelado | 27 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Jogo de panelas 5 peças | 35 | R$ 19.304,70 | 34,7% |
-| Webcam Full HD Compacto branco | 119 | R$ 17.961,84 | 47,4% |
-| Smartwatch esportivo | 38 | R$ 15.299,14 | 53,7% |
-| SSD 480 GB | 71 | R$ 13.404,04 | 52,2% |
-| Monitor LED 24 pol. Pro preto | 15 | R$ 12.036,00 | 42,5% |
+| Monitor LED 24 pol. | 26 | R$ 29.893,18 | 40,6% |
+| Teclado mecânico ABNT2 | 78 | R$ 18.234,44 | 39,0% |
+| Monitor LED 24 pol. Compacto branco | 16 | R$ 16.253,05 | 51,2% |
+| Mouse sem fio Compacto | 80 | R$ 11.121,76 | 41,7% |
+| Power bank 10000 mAh | 80 | R$ 9.940,85 | 53,0% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Parafusadeira a bateria | Acaba antes da reposição | 3 | 11 dias | 25 |
+| Mochila de trilha 30 L | Sem saldo | 0 | 0 dias | 17 |
+| Kit pincéis artísticos | Sem saldo | 0 | 0 dias | 7 |
+| Mouse sem fio Compacto | Acaba antes da reposição | 34 | 12 dias | 80 |
+| Trena 5 m | Acaba antes da reposição | 3 | 4 dias | 47 |
+| Tapete de yoga | Acaba antes da reposição | 2 | 2 dias | 28 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 03/12/2026 | 81/81 | R$ 3.629,09 | 5 | 7 |
 | 02/12/2026 | 81/81 | R$ 129,00 | 1 | 6 |
 | 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
 | 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
@@ -93,4 +98,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 02/11/2026 | 81/81 | R$ 549,90 | 1 | 7 |
 | 01/11/2026 | 81/81 | R$ 0,00 | 0 | 6 |
 | 31/10/2026 | 81/81 | R$ 159.235,44 | 113 | 7 |
-| 30/10/2026 | 81/81 | R$ 235.422,86 | 118 | 7 |
