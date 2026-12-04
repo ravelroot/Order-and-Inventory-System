@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 03/12/2026 às 12:07 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 04/12/2026 às 17:56 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -15,59 +15,61 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 
 | Indicador | Resultado |
 |---|---|
-| Situação | todos passaram |
-| Testes que passaram | 81 |
-| Testes com falha | 0 |
+| Situação | 63 com falha |
+| Testes que passaram | 18 |
+| Testes com falha | 63 |
 | Testes ignorados | 1 |
-| Duração | 8,0 s |
+| Duração | 18,2 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 3.629,09 |
-| Pedidos faturados | 5 |
-| Ticket médio | R$ 725,82 |
-| Estoque a preço de custo | R$ 254.808,12 |
-| Unidades em estoque | 2.864 |
+| Faturamento do mês | R$ 34.766,09 |
+| Pedidos faturados | 16 |
+| Ticket médio | R$ 2.172,88 |
+| Estoque a preço de custo | R$ 288.247,62 |
+| Unidades em estoque | 3.068 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 7 |
-| Confirmado | 5 |
-| Separado | 3 |
-| Faturado | 3 |
-| Enviado | 9 |
-| Entregue | 292 |
-| Cancelado | 27 |
+| Rascunho | 0 |
+| Confirmado | 3 |
+| Separado | 0 |
+| Faturado | 5 |
+| Enviado | 11 |
+| Entregue | 297 |
+| Cancelado | 34 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 26 | R$ 29.893,18 | 40,6% |
-| Teclado mecânico ABNT2 | 78 | R$ 18.234,44 | 39,0% |
-| Monitor LED 24 pol. Compacto branco | 16 | R$ 16.253,05 | 51,2% |
-| Mouse sem fio Compacto | 80 | R$ 11.121,76 | 41,7% |
-| Power bank 10000 mAh | 80 | R$ 9.940,85 | 53,0% |
+| SSD 480 GB | 104 | R$ 30.764,25 | 33,8% |
+| Parafusadeira a bateria | 76 | R$ 25.865,12 | 29,4% |
+| Monitor LED 24 pol. Pro branco | 28 | R$ 22.630,73 | 42,9% |
+| Monitor LED 24 pol. | 19 | R$ 17.018,16 | 36,8% |
+| Mochila de trilha 30 L | 57 | R$ 15.714,00 | 32,6% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Mochila de trilha 30 L | Sem saldo | 0 | 0 dias | 17 |
-| Kit pincéis artísticos | Sem saldo | 0 | 0 dias | 7 |
-| Mouse sem fio Compacto | Acaba antes da reposição | 34 | 12 dias | 80 |
-| Trena 5 m | Acaba antes da reposição | 3 | 4 dias | 47 |
-| Tapete de yoga | Acaba antes da reposição | 2 | 2 dias | 28 |
+| Toalha de banho | Acaba antes da reposição | 18 | 4 dias | 141 |
+| Caneta esferográfica azul cx 50 Compacto azul | Acaba antes da reposição | 53 | 9 dias | 132 |
+| Hub USB-C 7 em 1 | Acaba antes da reposição | 36 | 9 dias | 97 |
+| Cafeteira elétrica | Acaba antes da reposição | 5 | 2 dias | 81 |
+| Faqueiro inox 24 peças | Acaba antes da reposição | 5 | 2 dias | 77 |
+| SSD 480 GB | Acaba antes da reposição | 1 | 0 dias | 72 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 04/12/2026 | 18/81 | R$ 34.766,09 | 16 | 7 |
 | 03/12/2026 | 81/81 | R$ 3.629,09 | 5 | 7 |
 | 02/12/2026 | 81/81 | R$ 129,00 | 1 | 6 |
 | 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
@@ -97,4 +99,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 03/11/2026 | 81/81 | R$ 2.530,13 | 2 | 7 |
 | 02/11/2026 | 81/81 | R$ 549,90 | 1 | 7 |
 | 01/11/2026 | 81/81 | R$ 0,00 | 0 | 6 |
-| 31/10/2026 | 81/81 | R$ 159.235,44 | 113 | 7 |
