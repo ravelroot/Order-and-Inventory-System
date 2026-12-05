@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 04/12/2026 às 17:56 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 05/12/2026 às 17:37 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -15,60 +15,60 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 
 | Indicador | Resultado |
 |---|---|
-| Situação | 63 com falha |
-| Testes que passaram | 18 |
-| Testes com falha | 63 |
+| Situação | todos passaram |
+| Testes que passaram | 81 |
+| Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 18,2 s |
+| Duração | 13,8 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 34.766,09 |
-| Pedidos faturados | 16 |
-| Ticket médio | R$ 2.172,88 |
-| Estoque a preço de custo | R$ 288.247,62 |
-| Unidades em estoque | 3.068 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 30.164,38 |
+| Pedidos faturados | 10 |
+| Ticket médio | R$ 3.016,44 |
+| Estoque a preço de custo | R$ 261.423,88 |
+| Unidades em estoque | 2.710 |
+| Produtos abaixo do mínimo | 8 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 0 |
+| Rascunho | 2 |
 | Confirmado | 3 |
-| Separado | 0 |
+| Separado | 2 |
 | Faturado | 5 |
-| Enviado | 11 |
-| Entregue | 297 |
-| Cancelado | 34 |
+| Enviado | 4 |
+| Entregue | 299 |
+| Cancelado | 35 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| SSD 480 GB | 104 | R$ 30.764,25 | 33,8% |
-| Parafusadeira a bateria | 76 | R$ 25.865,12 | 29,4% |
-| Monitor LED 24 pol. Pro branco | 28 | R$ 22.630,73 | 42,9% |
-| Monitor LED 24 pol. | 19 | R$ 17.018,16 | 36,8% |
-| Mochila de trilha 30 L | 57 | R$ 15.714,00 | 32,6% |
+| Teclado mecânico ABNT2 | 80 | R$ 35.285,25 | 36,3% |
+| Smartwatch esportivo | 56 | R$ 30.679,75 | 28,4% |
+| Memória RAM 16 GB | 93 | R$ 26.609,72 | 52,6% |
+| Monitor LED 24 pol. Compacto cinza | 20 | R$ 19.724,31 | 36,8% |
+| Furadeira de impacto | 80 | R$ 19.463,99 | 40,5% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Toalha de banho | Acaba antes da reposição | 18 | 4 dias | 141 |
-| Caneta esferográfica azul cx 50 Compacto azul | Acaba antes da reposição | 53 | 9 dias | 132 |
-| Hub USB-C 7 em 1 | Acaba antes da reposição | 36 | 9 dias | 97 |
-| Cafeteira elétrica | Acaba antes da reposição | 5 | 2 dias | 81 |
-| Faqueiro inox 24 peças | Acaba antes da reposição | 5 | 2 dias | 77 |
-| SSD 480 GB | Acaba antes da reposição | 1 | 0 dias | 72 |
+| Mouse sem fio | Acaba antes da reposição | 7 | 2 dias | 74 |
+| Marca-texto cx 6 | Acaba antes da reposição | 4 | 3 dias | 50 |
+| Memória RAM 16 GB Premium cinza | Acaba antes da reposição | 4 | 3 dias | 34 |
+| Cafeteira elétrica | Acaba antes da reposição | 3 | 6 dias | 19 |
+| Trena 5 m | Acaba antes da reposição | 1 | 4 dias | 10 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 05/12/2026 | 81/81 | R$ 30.164,38 | 10 | 8 |
 | 04/12/2026 | 18/81 | R$ 34.766,09 | 16 | 7 |
 | 03/12/2026 | 81/81 | R$ 3.629,09 | 5 | 7 |
 | 02/12/2026 | 81/81 | R$ 129,00 | 1 | 6 |
@@ -98,4 +98,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 04/11/2026 | 81/81 | R$ 3.371,14 | 6 | 6 |
 | 03/11/2026 | 81/81 | R$ 2.530,13 | 2 | 7 |
 | 02/11/2026 | 81/81 | R$ 549,90 | 1 | 7 |
-| 01/11/2026 | 81/81 | R$ 0,00 | 0 | 6 |
