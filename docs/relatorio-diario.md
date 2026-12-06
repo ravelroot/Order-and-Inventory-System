@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 05/12/2026 às 17:37 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 06/12/2026 às 17:39 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,55 +19,56 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 13,8 s |
+| Duração | 13,9 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 30.164,38 |
-| Pedidos faturados | 10 |
-| Ticket médio | R$ 3.016,44 |
-| Estoque a preço de custo | R$ 261.423,88 |
-| Unidades em estoque | 2.710 |
+| Faturamento do mês | R$ 28.708,24 |
+| Pedidos faturados | 19 |
+| Ticket médio | R$ 1.510,96 |
+| Estoque a preço de custo | R$ 316.701,63 |
+| Unidades em estoque | 2.849 |
 | Produtos abaixo do mínimo | 8 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 2 |
-| Confirmado | 3 |
-| Separado | 2 |
-| Faturado | 5 |
-| Enviado | 4 |
-| Entregue | 299 |
-| Cancelado | 35 |
+| Rascunho | 6 |
+| Confirmado | 2 |
+| Separado | 4 |
+| Faturado | 1 |
+| Enviado | 11 |
+| Entregue | 296 |
+| Cancelado | 29 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Teclado mecânico ABNT2 | 80 | R$ 35.285,25 | 36,3% |
-| Smartwatch esportivo | 56 | R$ 30.679,75 | 28,4% |
-| Memória RAM 16 GB | 93 | R$ 26.609,72 | 52,6% |
-| Monitor LED 24 pol. Compacto cinza | 20 | R$ 19.724,31 | 36,8% |
-| Furadeira de impacto | 80 | R$ 19.463,99 | 40,5% |
+| Monitor LED 24 pol. | 31 | R$ 32.079,83 | 48,5% |
+| Hub USB-C 7 em 1 | 118 | R$ 25.683,84 | 34,6% |
+| Furadeira de impacto | 52 | R$ 16.077,25 | 35,9% |
+| Caixa de som portátil | 84 | R$ 15.931,50 | 44,9% |
+| Suporte para notebook | 93 | R$ 15.550,16 | 53,3% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Mouse sem fio | Acaba antes da reposição | 7 | 2 dias | 74 |
-| Marca-texto cx 6 | Acaba antes da reposição | 4 | 3 dias | 50 |
-| Memória RAM 16 GB Premium cinza | Acaba antes da reposição | 4 | 3 dias | 34 |
-| Cafeteira elétrica | Acaba antes da reposição | 3 | 6 dias | 19 |
-| Trena 5 m | Acaba antes da reposição | 1 | 4 dias | 10 |
+| Caderno universitário 200 fls | Acaba antes da reposição | 25 | 7 dias | 85 |
+| Suporte para notebook | Acaba antes da reposição | 26 | 8 dias | 83 |
+| Caneta esferográfica azul cx 50 | Acaba antes da reposição | 4 | 2 dias | 71 |
+| Etiquetas adesivas cx 1000 | Acaba antes da reposição | 1 | 1 dias | 45 |
+| Mouse sem fio | Acaba antes da reposição | 6 | 6 dias | 36 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 06/12/2026 | 81/81 | R$ 28.708,24 | 19 | 8 |
 | 05/12/2026 | 81/81 | R$ 30.164,38 | 10 | 8 |
 | 04/12/2026 | 18/81 | R$ 34.766,09 | 16 | 7 |
 | 03/12/2026 | 81/81 | R$ 3.629,09 | 5 | 7 |
@@ -97,4 +98,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 05/11/2026 | 81/81 | R$ 10.390,03 | 5 | 7 |
 | 04/11/2026 | 81/81 | R$ 3.371,14 | 6 | 6 |
 | 03/11/2026 | 81/81 | R$ 2.530,13 | 2 | 7 |
-| 02/11/2026 | 81/81 | R$ 549,90 | 1 | 7 |
