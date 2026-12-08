@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 06/12/2026 às 17:39 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 07/12/2026 às 23:13 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,55 +19,55 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 13,9 s |
+| Duração | 10,1 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 28.708,24 |
-| Pedidos faturados | 19 |
-| Ticket médio | R$ 1.510,96 |
-| Estoque a preço de custo | R$ 316.701,63 |
-| Unidades em estoque | 2.849 |
-| Produtos abaixo do mínimo | 8 |
+| Faturamento do mês | R$ 45.455,80 |
+| Pedidos faturados | 22 |
+| Ticket médio | R$ 2.066,17 |
+| Estoque a preço de custo | R$ 288.738,21 |
+| Unidades em estoque | 3.058 |
+| Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 6 |
+| Rascunho | 4 |
 | Confirmado | 2 |
-| Separado | 4 |
+| Separado | 2 |
 | Faturado | 1 |
-| Enviado | 11 |
-| Entregue | 296 |
-| Cancelado | 29 |
+| Enviado | 7 |
+| Entregue | 310 |
+| Cancelado | 24 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 31 | R$ 32.079,83 | 48,5% |
-| Hub USB-C 7 em 1 | 118 | R$ 25.683,84 | 34,6% |
-| Furadeira de impacto | 52 | R$ 16.077,25 | 35,9% |
-| Caixa de som portátil | 84 | R$ 15.931,50 | 44,9% |
-| Suporte para notebook | 93 | R$ 15.550,16 | 53,3% |
+| Monitor LED 24 pol. Essencial preto | 58 | R$ 48.217,96 | 46,5% |
+| Caixa de som portátil | 88 | R$ 34.144,00 | 49,2% |
+| Monitor LED 24 pol. | 23 | R$ 19.549,48 | 39,3% |
+| Webcam Full HD Compacto azul | 72 | R$ 15.015,72 | 32,2% |
+| Jogo de panelas 5 peças | 32 | R$ 13.715,95 | 53,6% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Caderno universitário 200 fls | Acaba antes da reposição | 25 | 7 dias | 85 |
-| Suporte para notebook | Acaba antes da reposição | 26 | 8 dias | 83 |
-| Caneta esferográfica azul cx 50 | Acaba antes da reposição | 4 | 2 dias | 71 |
-| Etiquetas adesivas cx 1000 | Acaba antes da reposição | 1 | 1 dias | 45 |
-| Mouse sem fio | Acaba antes da reposição | 6 | 6 dias | 36 |
+| Garrafa squeeze 750 ml | Acaba antes da reposição | 4 | 4 dias | 55 |
+| Caneta esferográfica azul cx 50 | Acaba antes da reposição | 4 | 3 dias | 41 |
+| Toalha de banho | Acaba antes da reposição | 2 | 2 dias | 39 |
+| Hub USB-C 7 em 1 Essencial azul | Acaba antes da reposição | 2 | 6 dias | 28 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 07/12/2026 | 81/81 | R$ 45.455,80 | 22 | 6 |
 | 06/12/2026 | 81/81 | R$ 28.708,24 | 19 | 8 |
 | 05/12/2026 | 81/81 | R$ 30.164,38 | 10 | 8 |
 | 04/12/2026 | 18/81 | R$ 34.766,09 | 16 | 7 |
@@ -97,4 +97,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 06/11/2026 | 81/81 | R$ 34.740,44 | 17 | 6 |
 | 05/11/2026 | 81/81 | R$ 10.390,03 | 5 | 7 |
 | 04/11/2026 | 81/81 | R$ 3.371,14 | 6 | 6 |
-| 03/11/2026 | 81/81 | R$ 2.530,13 | 2 | 7 |
