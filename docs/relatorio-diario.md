@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 07/12/2026 às 23:13 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 08/12/2026 às 20:37 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,54 +19,56 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 10,1 s |
+| Duração | 9,7 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 45.455,80 |
-| Pedidos faturados | 22 |
-| Ticket médio | R$ 2.066,17 |
-| Estoque a preço de custo | R$ 288.738,21 |
-| Unidades em estoque | 3.058 |
-| Produtos abaixo do mínimo | 6 |
+| Faturamento do mês | R$ 53.961,34 |
+| Pedidos faturados | 29 |
+| Ticket médio | R$ 1.860,74 |
+| Estoque a preço de custo | R$ 266.252,85 |
+| Unidades em estoque | 3.056 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 4 |
-| Confirmado | 2 |
-| Separado | 2 |
+| Rascunho | 2 |
+| Confirmado | 3 |
+| Separado | 3 |
 | Faturado | 1 |
 | Enviado | 7 |
-| Entregue | 310 |
-| Cancelado | 24 |
+| Entregue | 301 |
+| Cancelado | 33 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. Essencial preto | 58 | R$ 48.217,96 | 46,5% |
-| Caixa de som portátil | 88 | R$ 34.144,00 | 49,2% |
-| Monitor LED 24 pol. | 23 | R$ 19.549,48 | 39,3% |
-| Webcam Full HD Compacto azul | 72 | R$ 15.015,72 | 32,2% |
-| Jogo de panelas 5 peças | 32 | R$ 13.715,95 | 53,6% |
+| Monitor LED 24 pol. | 52 | R$ 48.756,88 | 47,6% |
+| Fone de ouvido Bluetooth | 115 | R$ 31.919,27 | 36,3% |
+| Memória RAM 16 GB | 61 | R$ 20.775,60 | 33,8% |
+| Smartwatch esportivo | 32 | R$ 13.454,40 | 38,5% |
+| SSD 480 GB | 46 | R$ 12.925,54 | 36,5% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Garrafa squeeze 750 ml | Acaba antes da reposição | 4 | 4 dias | 55 |
-| Caneta esferográfica azul cx 50 | Acaba antes da reposição | 4 | 3 dias | 41 |
-| Toalha de banho | Acaba antes da reposição | 2 | 2 dias | 39 |
-| Hub USB-C 7 em 1 Essencial azul | Acaba antes da reposição | 2 | 6 dias | 28 |
+| Jogo de panelas 5 peças | Sem saldo | 0 | 0 dias | 37 |
+| Corda de pular | Acaba antes da reposição | 56 | 11 dias | 105 |
+| Fone de ouvido Bluetooth | Acaba antes da reposição | 59 | 14 dias | 76 |
+| Monitor LED 24 pol. | Acaba antes da reposição | 5 | 3 dias | 64 |
+| Mouse sem fio | Acaba antes da reposição | 3 | 5 dias | 22 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 08/12/2026 | 81/81 | R$ 53.961,34 | 29 | 7 |
 | 07/12/2026 | 81/81 | R$ 45.455,80 | 22 | 6 |
 | 06/12/2026 | 81/81 | R$ 28.708,24 | 19 | 8 |
 | 05/12/2026 | 81/81 | R$ 30.164,38 | 10 | 8 |
@@ -96,4 +98,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 07/11/2026 | 81/81 | R$ 34.262,64 | 18 | 7 |
 | 06/11/2026 | 81/81 | R$ 34.740,44 | 17 | 6 |
 | 05/11/2026 | 81/81 | R$ 10.390,03 | 5 | 7 |
-| 04/11/2026 | 81/81 | R$ 3.371,14 | 6 | 6 |
