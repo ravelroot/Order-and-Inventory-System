@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 08/12/2026 às 20:37 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 10/12/2026 às 00:15 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,55 +19,56 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 9,7 s |
+| Duração | 10,7 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 53.961,34 |
-| Pedidos faturados | 29 |
-| Ticket médio | R$ 1.860,74 |
-| Estoque a preço de custo | R$ 266.252,85 |
-| Unidades em estoque | 3.056 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 75.134,49 |
+| Pedidos faturados | 38 |
+| Ticket médio | R$ 1.977,22 |
+| Estoque a preço de custo | R$ 248.460,68 |
+| Unidades em estoque | 2.805 |
+| Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 2 |
-| Confirmado | 3 |
-| Separado | 3 |
-| Faturado | 1 |
-| Enviado | 7 |
-| Entregue | 301 |
-| Cancelado | 33 |
+| Rascunho | 3 |
+| Confirmado | 4 |
+| Separado | 5 |
+| Faturado | 4 |
+| Enviado | 8 |
+| Entregue | 292 |
+| Cancelado | 27 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 52 | R$ 48.756,88 | 47,6% |
-| Fone de ouvido Bluetooth | 115 | R$ 31.919,27 | 36,3% |
-| Memória RAM 16 GB | 61 | R$ 20.775,60 | 33,8% |
-| Smartwatch esportivo | 32 | R$ 13.454,40 | 38,5% |
-| SSD 480 GB | 46 | R$ 12.925,54 | 36,5% |
+| Furadeira de impacto | 91 | R$ 39.519,62 | 52,9% |
+| Cafeteira elétrica | 126 | R$ 25.457,09 | 43,3% |
+| Jogo de chaves 40 peças | 115 | R$ 16.634,07 | 34,9% |
+| Monitor LED 24 pol. Pro preto | 12 | R$ 14.119,23 | 41,0% |
+| Parafusadeira a bateria | 30 | R$ 13.728,36 | 33,6% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Jogo de panelas 5 peças | Sem saldo | 0 | 0 dias | 37 |
-| Corda de pular | Acaba antes da reposição | 56 | 11 dias | 105 |
-| Fone de ouvido Bluetooth | Acaba antes da reposição | 59 | 14 dias | 76 |
-| Monitor LED 24 pol. | Acaba antes da reposição | 5 | 3 dias | 64 |
-| Mouse sem fio | Acaba antes da reposição | 3 | 5 dias | 22 |
+| Caixa de som portátil | Sem saldo | 0 | 0 dias | 36 |
+| Furadeira de impacto | Acaba antes da reposição | 13 | 4 dias | 77 |
+| Pote hermético kit 10 | Acaba antes da reposição | 4 | 6 dias | 45 |
+| Grampeador de mesa | Acaba antes da reposição | 32 | 14 dias | 43 |
+| Faqueiro inox 24 peças | Acaba antes da reposição | 6 | 4 dias | 37 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 10/12/2026 | 81/81 | R$ 75.134,49 | 38 | 6 |
 | 08/12/2026 | 81/81 | R$ 53.961,34 | 29 | 7 |
 | 07/12/2026 | 81/81 | R$ 45.455,80 | 22 | 6 |
 | 06/12/2026 | 81/81 | R$ 28.708,24 | 19 | 8 |
@@ -97,4 +98,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 11/11/2026 | 81/81 | R$ 100.376,68 | 43 | 7 |
 | 07/11/2026 | 81/81 | R$ 34.262,64 | 18 | 7 |
 | 06/11/2026 | 81/81 | R$ 34.740,44 | 17 | 6 |
-| 05/11/2026 | 81/81 | R$ 10.390,03 | 5 | 7 |
