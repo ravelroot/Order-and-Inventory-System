@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 10/12/2026 às 00:15 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 11/12/2026 às 02:56 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,55 +19,54 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 10,7 s |
+| Duração | 15,5 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 75.134,49 |
-| Pedidos faturados | 38 |
-| Ticket médio | R$ 1.977,22 |
-| Estoque a preço de custo | R$ 248.460,68 |
-| Unidades em estoque | 2.805 |
-| Produtos abaixo do mínimo | 6 |
+| Faturamento do mês | R$ 78.312,25 |
+| Pedidos faturados | 35 |
+| Ticket médio | R$ 2.237,49 |
+| Estoque a preço de custo | R$ 275.801,00 |
+| Unidades em estoque | 2.799 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 3 |
+| Rascunho | 5 |
 | Confirmado | 4 |
-| Separado | 5 |
-| Faturado | 4 |
-| Enviado | 8 |
-| Entregue | 292 |
-| Cancelado | 27 |
+| Separado | 4 |
+| Faturado | 0 |
+| Enviado | 4 |
+| Entregue | 291 |
+| Cancelado | 36 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Furadeira de impacto | 91 | R$ 39.519,62 | 52,9% |
-| Cafeteira elétrica | 126 | R$ 25.457,09 | 43,3% |
-| Jogo de chaves 40 peças | 115 | R$ 16.634,07 | 34,9% |
-| Monitor LED 24 pol. Pro preto | 12 | R$ 14.119,23 | 41,0% |
-| Parafusadeira a bateria | 30 | R$ 13.728,36 | 33,6% |
+| Furadeira de impacto | 51 | R$ 19.684,08 | 51,6% |
+| Smartwatch esportivo | 24 | R$ 18.659,20 | 47,2% |
+| Hub USB-C 7 em 1 Compacto | 78 | R$ 18.148,40 | 44,6% |
+| Monitor LED 24 pol. | 16 | R$ 16.354,11 | 45,6% |
+| Jogo de panelas 5 peças | 26 | R$ 12.783,96 | 49,2% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Caixa de som portátil | Sem saldo | 0 | 0 dias | 36 |
-| Furadeira de impacto | Acaba antes da reposição | 13 | 4 dias | 77 |
-| Pote hermético kit 10 | Acaba antes da reposição | 4 | 6 dias | 45 |
-| Grampeador de mesa | Acaba antes da reposição | 32 | 14 dias | 43 |
-| Faqueiro inox 24 peças | Acaba antes da reposição | 6 | 4 dias | 37 |
+| Tapete de yoga | Acaba antes da reposição | 2 | 1 dias | 90 |
+| Nível de bolha 40 cm | Acaba antes da reposição | 4 | 1 dias | 70 |
+| Rodo 60 cm | Acaba antes da reposição | 5 | 2 dias | 46 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 11/12/2026 | 81/81 | R$ 78.312,25 | 35 | 7 |
 | 10/12/2026 | 81/81 | R$ 75.134,49 | 38 | 6 |
 | 08/12/2026 | 81/81 | R$ 53.961,34 | 29 | 7 |
 | 07/12/2026 | 81/81 | R$ 45.455,80 | 22 | 6 |
@@ -97,4 +96,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 12/11/2026 | 81/81 | R$ 87.365,56 | 46 | 7 |
 | 11/11/2026 | 81/81 | R$ 100.376,68 | 43 | 7 |
 | 07/11/2026 | 81/81 | R$ 34.262,64 | 18 | 7 |
-| 06/11/2026 | 81/81 | R$ 34.740,44 | 17 | 6 |
