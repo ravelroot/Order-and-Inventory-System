@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 11/12/2026 às 02:56 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 12/12/2026 às 02:56 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,17 +19,17 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 15,5 s |
+| Duração | 11,0 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 78.312,25 |
-| Pedidos faturados | 35 |
-| Ticket médio | R$ 2.237,49 |
-| Estoque a preço de custo | R$ 275.801,00 |
-| Unidades em estoque | 2.799 |
+| Faturamento do mês | R$ 87.733,47 |
+| Pedidos faturados | 30 |
+| Ticket médio | R$ 2.924,45 |
+| Estoque a preço de custo | R$ 338.105,20 |
+| Unidades em estoque | 3.041 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
@@ -37,35 +37,35 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Etapa | Pedidos |
 |---|---:|
 | Rascunho | 5 |
-| Confirmado | 4 |
+| Confirmado | 6 |
 | Separado | 4 |
-| Faturado | 0 |
-| Enviado | 4 |
-| Entregue | 291 |
-| Cancelado | 36 |
+| Faturado | 2 |
+| Enviado | 12 |
+| Entregue | 284 |
+| Cancelado | 31 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Furadeira de impacto | 51 | R$ 19.684,08 | 51,6% |
-| Smartwatch esportivo | 24 | R$ 18.659,20 | 47,2% |
-| Hub USB-C 7 em 1 Compacto | 78 | R$ 18.148,40 | 44,6% |
-| Monitor LED 24 pol. | 16 | R$ 16.354,11 | 45,6% |
-| Jogo de panelas 5 peças | 26 | R$ 12.783,96 | 49,2% |
+| Monitor LED 24 pol. Plus azul | 116 | R$ 92.271,57 | 32,4% |
+| Hub USB-C 7 em 1 Essencial preto | 100 | R$ 21.977,94 | 50,9% |
+| Furadeira de impacto | 49 | R$ 15.191,60 | 49,1% |
+| Jogo de panelas 5 peças | 22 | R$ 11.611,30 | 44,4% |
+| Fone de ouvido Bluetooth | 28 | R$ 10.684,83 | 46,2% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Tapete de yoga | Acaba antes da reposição | 2 | 1 dias | 90 |
-| Nível de bolha 40 cm | Acaba antes da reposição | 4 | 1 dias | 70 |
-| Rodo 60 cm | Acaba antes da reposição | 5 | 2 dias | 46 |
+| Suporte para notebook Essencial cinza | Sem saldo | 0 | 0 dias | 16 |
+| Parafusadeira a bateria | Acaba antes da reposição | 2 | 4 dias | 30 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 12/12/2026 | 81/81 | R$ 87.733,47 | 30 | 7 |
 | 11/12/2026 | 81/81 | R$ 78.312,25 | 35 | 7 |
 | 10/12/2026 | 81/81 | R$ 75.134,49 | 38 | 6 |
 | 08/12/2026 | 81/81 | R$ 53.961,34 | 29 | 7 |
@@ -95,4 +95,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 13/11/2026 | 81/81 | R$ 136.270,67 | 46 | 6 |
 | 12/11/2026 | 81/81 | R$ 87.365,56 | 46 | 7 |
 | 11/11/2026 | 81/81 | R$ 100.376,68 | 43 | 7 |
-| 07/11/2026 | 81/81 | R$ 34.262,64 | 18 | 7 |
