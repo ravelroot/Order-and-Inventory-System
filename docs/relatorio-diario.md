@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 12/12/2026 às 02:56 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 13/12/2026 às 01:35 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,52 +19,55 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 11,0 s |
+| Duração | 10,6 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 87.733,47 |
-| Pedidos faturados | 30 |
-| Ticket médio | R$ 2.924,45 |
-| Estoque a preço de custo | R$ 338.105,20 |
-| Unidades em estoque | 3.041 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 93.120,18 |
+| Pedidos faturados | 48 |
+| Ticket médio | R$ 1.940,00 |
+| Estoque a preço de custo | R$ 276.448,28 |
+| Unidades em estoque | 2.740 |
+| Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 5 |
-| Confirmado | 6 |
+| Rascunho | 3 |
+| Confirmado | 5 |
 | Separado | 4 |
 | Faturado | 2 |
-| Enviado | 12 |
-| Entregue | 284 |
-| Cancelado | 31 |
+| Enviado | 10 |
+| Entregue | 298 |
+| Cancelado | 26 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. Plus azul | 116 | R$ 92.271,57 | 32,4% |
-| Hub USB-C 7 em 1 Essencial preto | 100 | R$ 21.977,94 | 50,9% |
-| Furadeira de impacto | 49 | R$ 15.191,60 | 49,1% |
-| Jogo de panelas 5 peças | 22 | R$ 11.611,30 | 44,4% |
-| Fone de ouvido Bluetooth | 28 | R$ 10.684,83 | 46,2% |
+| Monitor LED 24 pol. | 29 | R$ 26.573,53 | 45,0% |
+| Smartwatch esportivo | 46 | R$ 16.130,27 | 37,5% |
+| Mochila de trilha 30 L | 62 | R$ 16.055,12 | 31,7% |
+| Webcam Full HD | 46 | R$ 10.625,18 | 46,7% |
+| Memória RAM 16 GB | 26 | R$ 9.262,55 | 39,2% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Suporte para notebook Essencial cinza | Sem saldo | 0 | 0 dias | 16 |
-| Parafusadeira a bateria | Acaba antes da reposição | 2 | 4 dias | 30 |
+| Halteres 2 kg par | Acaba antes da reposição | 31 | 10 dias | 71 |
+| Mouse sem fio | Acaba antes da reposição | 2 | 1 dias | 51 |
+| Bola de futebol | Acaba antes da reposição | 3 | 2 dias | 38 |
+| Garrafa squeeze 750 ml | Acaba antes da reposição | 3 | 5 dias | 26 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 13/12/2026 | 81/81 | R$ 93.120,18 | 48 | 6 |
 | 12/12/2026 | 81/81 | R$ 87.733,47 | 30 | 7 |
 | 11/12/2026 | 81/81 | R$ 78.312,25 | 35 | 7 |
 | 10/12/2026 | 81/81 | R$ 75.134,49 | 38 | 6 |
@@ -94,4 +97,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 14/11/2026 | 81/81 | R$ 89.284,62 | 45 | 6 |
 | 13/11/2026 | 81/81 | R$ 136.270,67 | 46 | 6 |
 | 12/11/2026 | 81/81 | R$ 87.365,56 | 46 | 7 |
-| 11/11/2026 | 81/81 | R$ 100.376,68 | 43 | 7 |
