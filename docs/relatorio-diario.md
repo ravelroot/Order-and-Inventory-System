@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 13/12/2026 às 01:35 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 14/12/2026 às 00:50 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,54 +19,57 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 10,6 s |
+| Duração | 13,3 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 93.120,18 |
-| Pedidos faturados | 48 |
-| Ticket médio | R$ 1.940,00 |
-| Estoque a preço de custo | R$ 276.448,28 |
-| Unidades em estoque | 2.740 |
-| Produtos abaixo do mínimo | 6 |
+| Faturamento do mês | R$ 79.642,79 |
+| Pedidos faturados | 50 |
+| Ticket médio | R$ 1.592,86 |
+| Estoque a preço de custo | R$ 252.002,25 |
+| Unidades em estoque | 2.538 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 3 |
-| Confirmado | 5 |
-| Separado | 4 |
+| Rascunho | 1 |
+| Confirmado | 1 |
+| Separado | 3 |
 | Faturado | 2 |
-| Enviado | 10 |
-| Entregue | 298 |
-| Cancelado | 26 |
+| Enviado | 9 |
+| Entregue | 287 |
+| Cancelado | 43 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 29 | R$ 26.573,53 | 45,0% |
-| Smartwatch esportivo | 46 | R$ 16.130,27 | 37,5% |
-| Mochila de trilha 30 L | 62 | R$ 16.055,12 | 31,7% |
-| Webcam Full HD | 46 | R$ 10.625,18 | 46,7% |
-| Memória RAM 16 GB | 26 | R$ 9.262,55 | 39,2% |
+| Monitor LED 24 pol. | 24 | R$ 28.541,55 | 47,5% |
+| Suporte para notebook Premium branco | 135 | R$ 17.667,48 | 44,0% |
+| Mochila de trilha 30 L | 36 | R$ 10.812,44 | 33,2% |
+| Monitor LED 24 pol. Premium cinza | 10 | R$ 10.359,90 | 47,4% |
+| Smartwatch esportivo | 13 | R$ 8.088,02 | 52,9% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Halteres 2 kg par | Acaba antes da reposição | 31 | 10 dias | 71 |
-| Mouse sem fio | Acaba antes da reposição | 2 | 1 dias | 51 |
-| Bola de futebol | Acaba antes da reposição | 3 | 2 dias | 38 |
-| Garrafa squeeze 750 ml | Acaba antes da reposição | 3 | 5 dias | 26 |
+| Tapete de yoga | Sem saldo | 0 | 0 dias | 52 |
+| Suporte para notebook Premium branco | Acaba antes da reposição | 20 | 4 dias | 89 |
+| Etiquetas adesivas cx 1000 | Acaba antes da reposição | 1 | 1 dias | 83 |
+| Suporte para notebook | Acaba antes da reposição | 5 | 3 dias | 45 |
+| Teclado mecânico ABNT2 | Acaba antes da reposição | 2 | 2 dias | 32 |
+| Toalha de banho | Acaba antes da reposição | 1 | 4 dias | 10 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 14/12/2026 | 81/81 | R$ 79.642,79 | 50 | 7 |
 | 13/12/2026 | 81/81 | R$ 93.120,18 | 48 | 6 |
 | 12/12/2026 | 81/81 | R$ 87.733,47 | 30 | 7 |
 | 11/12/2026 | 81/81 | R$ 78.312,25 | 35 | 7 |
@@ -96,4 +99,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 15/11/2026 | 81/81 | R$ 66.366,63 | 48 | 6 |
 | 14/11/2026 | 81/81 | R$ 89.284,62 | 45 | 6 |
 | 13/11/2026 | 81/81 | R$ 136.270,67 | 46 | 6 |
-| 12/11/2026 | 81/81 | R$ 87.365,56 | 46 | 7 |
