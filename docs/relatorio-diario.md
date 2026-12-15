@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 14/12/2026 às 00:50 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 15/12/2026 às 07:08 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,56 +19,53 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 13,3 s |
+| Duração | 9,1 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 79.642,79 |
-| Pedidos faturados | 50 |
-| Ticket médio | R$ 1.592,86 |
-| Estoque a preço de custo | R$ 252.002,25 |
-| Unidades em estoque | 2.538 |
+| Faturamento do mês | R$ 77.165,27 |
+| Pedidos faturados | 58 |
+| Ticket médio | R$ 1.330,44 |
+| Estoque a preço de custo | R$ 310.187,77 |
+| Unidades em estoque | 3.060 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 1 |
-| Confirmado | 1 |
-| Separado | 3 |
+| Rascunho | 2 |
+| Confirmado | 2 |
+| Separado | 2 |
 | Faturado | 2 |
-| Enviado | 9 |
-| Entregue | 287 |
-| Cancelado | 43 |
+| Enviado | 11 |
+| Entregue | 282 |
+| Cancelado | 42 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 24 | R$ 28.541,55 | 47,5% |
-| Suporte para notebook Premium branco | 135 | R$ 17.667,48 | 44,0% |
-| Mochila de trilha 30 L | 36 | R$ 10.812,44 | 33,2% |
-| Monitor LED 24 pol. Premium cinza | 10 | R$ 10.359,90 | 47,4% |
-| Smartwatch esportivo | 13 | R$ 8.088,02 | 52,9% |
+| Webcam Full HD | 60 | R$ 16.950,76 | 38,9% |
+| Hub USB-C 7 em 1 Plus azul | 89 | R$ 16.216,64 | 53,4% |
+| Memória RAM 16 GB | 37 | R$ 13.571,82 | 52,2% |
+| SSD 480 GB Premium cinza | 64 | R$ 13.394,05 | 35,1% |
+| Jogo de panelas 5 peças | 21 | R$ 10.752,75 | 35,5% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Tapete de yoga | Sem saldo | 0 | 0 dias | 52 |
-| Suporte para notebook Premium branco | Acaba antes da reposição | 20 | 4 dias | 89 |
-| Etiquetas adesivas cx 1000 | Acaba antes da reposição | 1 | 1 dias | 83 |
-| Suporte para notebook | Acaba antes da reposição | 5 | 3 dias | 45 |
-| Teclado mecânico ABNT2 | Acaba antes da reposição | 2 | 2 dias | 32 |
-| Toalha de banho | Acaba antes da reposição | 1 | 4 dias | 10 |
+| Power bank 10000 mAh | Acaba antes da reposição | 3 | 3 dias | 49 |
+| Smartwatch esportivo | Acaba antes da reposição | 3 | 8 dias | 28 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 15/12/2026 | 81/81 | R$ 77.165,27 | 58 | 7 |
 | 14/12/2026 | 81/81 | R$ 79.642,79 | 50 | 7 |
 | 13/12/2026 | 81/81 | R$ 93.120,18 | 48 | 6 |
 | 12/12/2026 | 81/81 | R$ 87.733,47 | 30 | 7 |
@@ -98,4 +95,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 16/11/2026 | 81/81 | R$ 183.554,11 | 66 | 8 |
 | 15/11/2026 | 81/81 | R$ 66.366,63 | 48 | 6 |
 | 14/11/2026 | 81/81 | R$ 89.284,62 | 45 | 6 |
-| 13/11/2026 | 81/81 | R$ 136.270,67 | 46 | 6 |
