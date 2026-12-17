@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 16/12/2026 às 18:10 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 17/12/2026 às 14:57 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,54 +19,54 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 11,4 s |
+| Duração | 12,1 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 139.750,31 |
-| Pedidos faturados | 70 |
-| Ticket médio | R$ 1.996,43 |
-| Estoque a preço de custo | R$ 233.770,15 |
-| Unidades em estoque | 2.733 |
+| Faturamento do mês | R$ 112.203,25 |
+| Pedidos faturados | 66 |
+| Ticket médio | R$ 1.700,05 |
+| Estoque a preço de custo | R$ 268.603,54 |
+| Unidades em estoque | 2.654 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 7 |
-| Confirmado | 2 |
-| Separado | 6 |
-| Faturado | 1 |
-| Enviado | 8 |
-| Entregue | 298 |
-| Cancelado | 27 |
+| Rascunho | 6 |
+| Confirmado | 4 |
+| Separado | 3 |
+| Faturado | 3 |
+| Enviado | 11 |
+| Entregue | 288 |
+| Cancelado | 35 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 86 | R$ 60.537,55 | 47,4% |
-| Monitor LED 24 pol. Premium azul | 27 | R$ 32.407,35 | 42,8% |
-| Cafeteira elétrica | 78 | R$ 19.206,40 | 34,4% |
-| Memória RAM 16 GB | 81 | R$ 18.278,85 | 40,6% |
-| Furadeira de impacto | 79 | R$ 17.114,07 | 51,9% |
+| Jogo de panelas 5 peças | 57 | R$ 31.807,23 | 37,9% |
+| Parafusadeira a bateria | 88 | R$ 21.914,70 | 42,4% |
+| Memória RAM 16 GB | 50 | R$ 16.005,91 | 39,1% |
+| Teclado mecânico ABNT2 Premium preto | 35 | R$ 13.455,04 | 40,3% |
+| Rodo 60 cm | 301 | R$ 12.469,99 | 42,8% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Teclado mecânico ABNT2 | Sem saldo | 0 | 0 dias | 36 |
-| Monitor LED 24 pol. | Acaba antes da reposição | 3 | 1 dias | 71 |
-| Tinta guache 12 cores | Acaba antes da reposição | 10 | 4 dias | 70 |
-| Etiquetas adesivas cx 1000 | Acaba antes da reposição | 3 | 1 dias | 64 |
+| Rodo 60 cm | Sem saldo | 0 | 0 dias | 232 |
+| Luvas nitrílicas cx 100 | Sem saldo | 0 | 0 dias | 21 |
+| Grampeador de mesa | Acaba antes da reposição | 4 | 5 dias | 36 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 17/12/2026 | 81/81 | R$ 112.203,25 | 66 | 7 |
 | 16/12/2026 | 81/81 | R$ 139.750,31 | 70 | 7 |
 | 15/12/2026 | 81/81 | R$ 77.165,27 | 58 | 7 |
 | 14/12/2026 | 81/81 | R$ 79.642,79 | 50 | 7 |
@@ -96,4 +96,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 18/11/2026 | 81/81 | R$ 143.534,49 | 69 | 6 |
 | 17/11/2026 | 81/81 | R$ 187.461,28 | 74 | 5 |
 | 16/11/2026 | 81/81 | R$ 183.554,11 | 66 | 8 |
-| 15/11/2026 | 81/81 | R$ 66.366,63 | 48 | 6 |
