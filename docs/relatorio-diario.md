@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 17/12/2026 às 14:57 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 18/12/2026 às 14:44 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,53 +19,53 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 12,1 s |
+| Duração | 14,8 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 112.203,25 |
-| Pedidos faturados | 66 |
-| Ticket médio | R$ 1.700,05 |
-| Estoque a preço de custo | R$ 268.603,54 |
-| Unidades em estoque | 2.654 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 209.547,85 |
+| Pedidos faturados | 78 |
+| Ticket médio | R$ 2.686,51 |
+| Estoque a preço de custo | R$ 305.936,52 |
+| Unidades em estoque | 2.854 |
+| Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 6 |
-| Confirmado | 4 |
-| Separado | 3 |
-| Faturado | 3 |
-| Enviado | 11 |
-| Entregue | 288 |
-| Cancelado | 35 |
+| Rascunho | 5 |
+| Confirmado | 6 |
+| Separado | 6 |
+| Faturado | 5 |
+| Enviado | 10 |
+| Entregue | 285 |
+| Cancelado | 32 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Jogo de panelas 5 peças | 57 | R$ 31.807,23 | 37,9% |
-| Parafusadeira a bateria | 88 | R$ 21.914,70 | 42,4% |
-| Memória RAM 16 GB | 50 | R$ 16.005,91 | 39,1% |
-| Teclado mecânico ABNT2 Premium preto | 35 | R$ 13.455,04 | 40,3% |
-| Rodo 60 cm | 301 | R$ 12.469,99 | 42,8% |
+| Jogo de panelas 5 peças | 165 | R$ 80.925,78 | 43,7% |
+| Monitor LED 24 pol. Pro cinza | 39 | R$ 37.849,11 | 46,6% |
+| Memória RAM 16 GB Essencial | 94 | R$ 21.756,84 | 40,6% |
+| Monitor LED 24 pol. | 15 | R$ 14.772,61 | 48,5% |
+| Smartwatch esportivo | 31 | R$ 14.030,95 | 34,5% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Rodo 60 cm | Sem saldo | 0 | 0 dias | 232 |
-| Luvas nitrílicas cx 100 | Sem saldo | 0 | 0 dias | 21 |
-| Grampeador de mesa | Acaba antes da reposição | 4 | 5 dias | 36 |
+| Suporte para notebook | Acaba antes da reposição | 6 | 5 dias | 50 |
+| Jogo de chaves 40 peças | Acaba antes da reposição | 8 | 10 dias | 25 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 18/12/2026 | 81/81 | R$ 209.547,85 | 78 | 6 |
 | 17/12/2026 | 81/81 | R$ 112.203,25 | 66 | 7 |
 | 16/12/2026 | 81/81 | R$ 139.750,31 | 70 | 7 |
 | 15/12/2026 | 81/81 | R$ 77.165,27 | 58 | 7 |
@@ -95,4 +95,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 19/11/2026 | 81/81 | R$ 114.050,77 | 75 | 7 |
 | 18/11/2026 | 81/81 | R$ 143.534,49 | 69 | 6 |
 | 17/11/2026 | 81/81 | R$ 187.461,28 | 74 | 5 |
-| 16/11/2026 | 81/81 | R$ 183.554,11 | 66 | 8 |
