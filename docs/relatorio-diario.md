@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 18/12/2026 às 14:44 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 19/12/2026 às 14:10 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,52 +19,55 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 14,8 s |
+| Duração | 11,6 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 209.547,85 |
-| Pedidos faturados | 78 |
-| Ticket médio | R$ 2.686,51 |
-| Estoque a preço de custo | R$ 305.936,52 |
-| Unidades em estoque | 2.854 |
+| Faturamento do mês | R$ 106.864,09 |
+| Pedidos faturados | 70 |
+| Ticket médio | R$ 1.526,63 |
+| Estoque a preço de custo | R$ 276.999,44 |
+| Unidades em estoque | 2.888 |
 | Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 5 |
-| Confirmado | 6 |
-| Separado | 6 |
-| Faturado | 5 |
-| Enviado | 10 |
-| Entregue | 285 |
-| Cancelado | 32 |
+| Rascunho | 1 |
+| Confirmado | 3 |
+| Separado | 7 |
+| Faturado | 1 |
+| Enviado | 6 |
+| Entregue | 293 |
+| Cancelado | 37 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Jogo de panelas 5 peças | 165 | R$ 80.925,78 | 43,7% |
-| Monitor LED 24 pol. Pro cinza | 39 | R$ 37.849,11 | 46,6% |
-| Memória RAM 16 GB Essencial | 94 | R$ 21.756,84 | 40,6% |
-| Monitor LED 24 pol. | 15 | R$ 14.772,61 | 48,5% |
-| Smartwatch esportivo | 31 | R$ 14.030,95 | 34,5% |
+| Monitor LED 24 pol. Essencial | 28 | R$ 31.811,12 | 34,4% |
+| Smartwatch esportivo | 32 | R$ 15.126,10 | 43,1% |
+| Parafusadeira a bateria | 35 | R$ 9.664,18 | 50,2% |
+| Fone de ouvido Bluetooth | 22 | R$ 7.320,86 | 48,9% |
+| Caixa de som portátil | 19 | R$ 7.283,82 | 32,9% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Suporte para notebook | Acaba antes da reposição | 6 | 5 dias | 50 |
-| Jogo de chaves 40 peças | Acaba antes da reposição | 8 | 10 dias | 25 |
+| Pano de microfibra pc 5 | Acaba antes da reposição | 6 | 3 dias | 62 |
+| Detergente neutro 5 L | Acaba antes da reposição | 3 | 4 dias | 31 |
+| Cafeteira elétrica | Acaba antes da reposição | 5 | 7 dias | 17 |
+| Power bank 10000 mAh | Acaba antes da reposição | 3 | 6 dias | 13 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 19/12/2026 | 81/81 | R$ 106.864,09 | 70 | 6 |
 | 18/12/2026 | 81/81 | R$ 209.547,85 | 78 | 6 |
 | 17/12/2026 | 81/81 | R$ 112.203,25 | 66 | 7 |
 | 16/12/2026 | 81/81 | R$ 139.750,31 | 70 | 7 |
@@ -94,4 +97,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 20/11/2026 | 81/81 | R$ 158.483,35 | 75 | 7 |
 | 19/11/2026 | 81/81 | R$ 114.050,77 | 75 | 7 |
 | 18/11/2026 | 81/81 | R$ 143.534,49 | 69 | 6 |
-| 17/11/2026 | 81/81 | R$ 187.461,28 | 74 | 5 |
