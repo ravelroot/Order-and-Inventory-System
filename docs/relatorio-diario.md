@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 20/12/2026 às 14:23 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 21/12/2026 às 18:08 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,17 +19,17 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 9,5 s |
+| Duração | 10,0 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 98.421,66 |
-| Pedidos faturados | 74 |
-| Ticket médio | R$ 1.330,02 |
-| Estoque a preço de custo | R$ 276.814,68 |
-| Unidades em estoque | 2.950 |
+| Faturamento do mês | R$ 185.027,68 |
+| Pedidos faturados | 86 |
+| Ticket médio | R$ 2.151,48 |
+| Estoque a preço de custo | R$ 334.129,33 |
+| Unidades em estoque | 2.913 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
@@ -37,36 +37,36 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Etapa | Pedidos |
 |---|---:|
 | Rascunho | 2 |
-| Confirmado | 3 |
-| Separado | 6 |
-| Faturado | 2 |
-| Enviado | 12 |
-| Entregue | 290 |
-| Cancelado | 35 |
+| Confirmado | 0 |
+| Separado | 5 |
+| Faturado | 1 |
+| Enviado | 16 |
+| Entregue | 304 |
+| Cancelado | 22 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Fone de ouvido Bluetooth | 122 | R$ 37.301,65 | 51,7% |
-| Smartwatch esportivo | 39 | R$ 11.976,13 | 43,4% |
-| Memória RAM 16 GB | 31 | R$ 10.199,21 | 53,7% |
-| Caixa de som portátil | 23 | R$ 9.622,45 | 28,7% |
-| Memória RAM 16 GB Essencial cinza | 28 | R$ 8.642,73 | 45,9% |
+| Monitor LED 24 pol. | 86 | R$ 96.270,54 | 49,5% |
+| Furadeira de impacto | 58 | R$ 18.869,38 | 33,4% |
+| Caixa de som portátil | 57 | R$ 18.291,94 | 43,8% |
+| Webcam Full HD | 64 | R$ 16.471,94 | 49,3% |
+| SSD 480 GB | 61 | R$ 14.047,89 | 44,8% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Memória RAM 16 GB Essencial cinza | Acaba antes da reposição | 3 | 3 dias | 46 |
-| Teclado mecânico ABNT2 Pro branco | Acaba antes da reposição | 4 | 5 dias | 46 |
-| Caixa de som portátil | Acaba antes da reposição | 3 | 3 dias | 32 |
-| SSD 480 GB Essencial | Acaba antes da reposição | 1 | 1 dias | 31 |
+| Trena 5 m | Acaba antes da reposição | 4 | 1 dias | 64 |
+| Faqueiro inox 24 peças | Acaba antes da reposição | 3 | 4 dias | 24 |
+| Memória RAM 16 GB Essencial branco | Acaba antes da reposição | 2 | 4 dias | 23 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 21/12/2026 | 81/81 | R$ 185.027,68 | 86 | 7 |
 | 20/12/2026 | 81/81 | R$ 98.421,66 | 74 | 7 |
 | 19/12/2026 | 81/81 | R$ 106.864,09 | 70 | 6 |
 | 18/12/2026 | 81/81 | R$ 209.547,85 | 78 | 6 |
@@ -96,4 +96,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 22/11/2026 | 81/81 | R$ 170.918,83 | 84 | 6 |
 | 21/11/2026 | 81/81 | R$ 119.179,63 | 64 | 7 |
 | 20/11/2026 | 81/81 | R$ 158.483,35 | 75 | 7 |
-| 19/11/2026 | 81/81 | R$ 114.050,77 | 75 | 7 |
