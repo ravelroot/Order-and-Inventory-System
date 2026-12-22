@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 21/12/2026 às 18:08 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 22/12/2026 às 16:24 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,53 +19,53 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 10,0 s |
+| Duração | 10,1 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 185.027,68 |
-| Pedidos faturados | 86 |
-| Ticket médio | R$ 2.151,48 |
-| Estoque a preço de custo | R$ 334.129,33 |
-| Unidades em estoque | 2.913 |
+| Faturamento do mês | R$ 141.512,15 |
+| Pedidos faturados | 96 |
+| Ticket médio | R$ 1.474,08 |
+| Estoque a preço de custo | R$ 247.928,98 |
+| Unidades em estoque | 2.768 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 2 |
-| Confirmado | 0 |
-| Separado | 5 |
-| Faturado | 1 |
-| Enviado | 16 |
-| Entregue | 304 |
-| Cancelado | 22 |
+| Rascunho | 4 |
+| Confirmado | 2 |
+| Separado | 2 |
+| Faturado | 3 |
+| Enviado | 9 |
+| Entregue | 299 |
+| Cancelado | 30 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 86 | R$ 96.270,54 | 49,5% |
-| Furadeira de impacto | 58 | R$ 18.869,38 | 33,4% |
-| Caixa de som portátil | 57 | R$ 18.291,94 | 43,8% |
-| Webcam Full HD | 64 | R$ 16.471,94 | 49,3% |
-| SSD 480 GB | 61 | R$ 14.047,89 | 44,8% |
+| Teclado mecânico ABNT2 | 70 | R$ 20.600,91 | 51,6% |
+| Memória RAM 16 GB Plus cinza | 62 | R$ 14.381,91 | 49,3% |
+| Monitor LED 24 pol. Essencial azul | 14 | R$ 13.185,90 | 51,5% |
+| Webcam Full HD | 37 | R$ 11.890,86 | 36,3% |
+| Garrafa térmica 1 L | 94 | R$ 11.481,12 | 43,0% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Trena 5 m | Acaba antes da reposição | 4 | 1 dias | 64 |
-| Faqueiro inox 24 peças | Acaba antes da reposição | 3 | 4 dias | 24 |
-| Memória RAM 16 GB Essencial branco | Acaba antes da reposição | 2 | 4 dias | 23 |
+| Bloco de desenho A3 | Acaba antes da reposição | 28 | 10 dias | 74 |
+| Webcam Full HD | Acaba antes da reposição | 5 | 4 dias | 52 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 22/12/2026 | 81/81 | R$ 141.512,15 | 96 | 7 |
 | 21/12/2026 | 81/81 | R$ 185.027,68 | 86 | 7 |
 | 20/12/2026 | 81/81 | R$ 98.421,66 | 74 | 7 |
 | 19/12/2026 | 81/81 | R$ 106.864,09 | 70 | 6 |
@@ -95,4 +95,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 23/11/2026 | 81/81 | R$ 185.877,52 | 88 | 6 |
 | 22/11/2026 | 81/81 | R$ 170.918,83 | 84 | 6 |
 | 21/11/2026 | 81/81 | R$ 119.179,63 | 64 | 7 |
-| 20/11/2026 | 81/81 | R$ 158.483,35 | 75 | 7 |
