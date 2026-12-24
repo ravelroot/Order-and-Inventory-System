@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 23/12/2026 às 16:04 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 24/12/2026 às 15:51 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,53 +19,54 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 14,9 s |
+| Duração | 7,5 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 193.101,80 |
-| Pedidos faturados | 89 |
-| Ticket médio | R$ 2.169,68 |
-| Estoque a preço de custo | R$ 293.118,57 |
-| Unidades em estoque | 2.877 |
+| Faturamento do mês | R$ 175.968,56 |
+| Pedidos faturados | 99 |
+| Ticket médio | R$ 1.777,46 |
+| Estoque a preço de custo | R$ 319.989,53 |
+| Unidades em estoque | 3.169 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 3 |
-| Confirmado | 1 |
-| Separado | 2 |
+| Rascunho | 7 |
+| Confirmado | 4 |
+| Separado | 4 |
 | Faturado | 3 |
-| Enviado | 9 |
-| Entregue | 287 |
-| Cancelado | 41 |
+| Enviado | 7 |
+| Entregue | 284 |
+| Cancelado | 39 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Monitor LED 24 pol. | 34 | R$ 28.173,17 | 39,7% |
-| Smartwatch esportivo | 32 | R$ 23.796,47 | 45,3% |
-| Fone de ouvido Bluetooth | 69 | R$ 20.263,32 | 40,6% |
-| Jogo de panelas 5 peças | 36 | R$ 16.648,92 | 31,0% |
-| Teclado mecânico ABNT2 | 25 | R$ 11.286,53 | 30,1% |
+| Suporte para notebook Plus branco | 181 | R$ 28.691,66 | 29,7% |
+| Monitor LED 24 pol. | 24 | R$ 19.824,60 | 29,1% |
+| Suporte para notebook | 135 | R$ 15.714,74 | 32,7% |
+| Smartwatch esportivo | 19 | R$ 14.932,91 | 35,5% |
+| Caixa de som portátil | 48 | R$ 11.707,92 | 34,2% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Cabo HDMI 2 m | Acaba antes da reposição | 36 | 8 dias | 104 |
-| Faqueiro inox 24 peças | Acaba antes da reposição | 2 | 2 dias | 52 |
-| Parafusadeira a bateria | Acaba antes da reposição | 4 | 6 dias | 20 |
+| Webcam Full HD | Acaba antes da reposição | 1 | 1 dias | 41 |
+| Hub USB-C 7 em 1 | Acaba antes da reposição | 2 | 4 dias | 15 |
+| Tapete de yoga | Acaba antes da reposição | 1 | 6 dias | 13 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 24/12/2026 | 81/81 | R$ 175.968,56 | 99 | 7 |
 | 23/12/2026 | 81/81 | R$ 193.101,80 | 89 | 7 |
 | 22/12/2026 | 81/81 | R$ 141.512,15 | 96 | 7 |
 | 21/12/2026 | 81/81 | R$ 185.027,68 | 86 | 7 |
@@ -95,4 +96,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 25/11/2026 | 81/81 | R$ 136.489,10 | 102 | 6 |
 | 24/11/2026 | 81/81 | R$ 156.433,38 | 101 | 8 |
 | 23/11/2026 | 81/81 | R$ 185.877,52 | 88 | 6 |
-| 22/11/2026 | 81/81 | R$ 170.918,83 | 84 | 6 |
