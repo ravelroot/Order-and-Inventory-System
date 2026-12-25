@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 24/12/2026 às 15:51 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 25/12/2026 às 15:46 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,53 +19,55 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 7,5 s |
+| Duração | 8,3 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 175.968,56 |
-| Pedidos faturados | 99 |
-| Ticket médio | R$ 1.777,46 |
-| Estoque a preço de custo | R$ 319.989,53 |
-| Unidades em estoque | 3.169 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 208.074,67 |
+| Pedidos faturados | 110 |
+| Ticket médio | R$ 1.891,59 |
+| Estoque a preço de custo | R$ 285.128,57 |
+| Unidades em estoque | 2.858 |
+| Produtos abaixo do mínimo | 8 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 7 |
-| Confirmado | 4 |
-| Separado | 4 |
-| Faturado | 3 |
-| Enviado | 7 |
-| Entregue | 284 |
-| Cancelado | 39 |
+| Rascunho | 6 |
+| Confirmado | 1 |
+| Separado | 5 |
+| Faturado | 5 |
+| Enviado | 9 |
+| Entregue | 291 |
+| Cancelado | 32 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Suporte para notebook Plus branco | 181 | R$ 28.691,66 | 29,7% |
-| Monitor LED 24 pol. | 24 | R$ 19.824,60 | 29,1% |
-| Suporte para notebook | 135 | R$ 15.714,74 | 32,7% |
-| Smartwatch esportivo | 19 | R$ 14.932,91 | 35,5% |
-| Caixa de som portátil | 48 | R$ 11.707,92 | 34,2% |
+| Caixa de som portátil | 84 | R$ 34.622,09 | 44,1% |
+| Furadeira de impacto | 64 | R$ 27.875,68 | 34,5% |
+| Parafusadeira a bateria | 36 | R$ 16.043,75 | 31,8% |
+| Hub USB-C 7 em 1 Compacto azul | 137 | R$ 13.320,56 | 39,9% |
+| Teclado mecânico ABNT2 | 33 | R$ 13.065,13 | 31,6% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Webcam Full HD | Acaba antes da reposição | 1 | 1 dias | 41 |
-| Hub USB-C 7 em 1 | Acaba antes da reposição | 2 | 4 dias | 15 |
-| Tapete de yoga | Acaba antes da reposição | 1 | 6 dias | 13 |
+| Hub USB-C 7 em 1 Compacto azul | Acaba antes da reposição | 41 | 9 dias | 101 |
+| Teclado mecânico ABNT2 | Acaba antes da reposição | 2 | 2 dias | 31 |
+| Mouse sem fio Essencial | Acaba antes da reposição | 4 | 5 dias | 28 |
+| Bola de futebol | Acaba antes da reposição | 6 | 9 dias | 26 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 25/12/2026 | 81/81 | R$ 208.074,67 | 110 | 8 |
 | 24/12/2026 | 81/81 | R$ 175.968,56 | 99 | 7 |
 | 23/12/2026 | 81/81 | R$ 193.101,80 | 89 | 7 |
 | 22/12/2026 | 81/81 | R$ 141.512,15 | 96 | 7 |
@@ -95,4 +97,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 26/11/2026 | 81/81 | R$ 161.629,50 | 94 | 7 |
 | 25/11/2026 | 81/81 | R$ 136.489,10 | 102 | 6 |
 | 24/11/2026 | 81/81 | R$ 156.433,38 | 101 | 8 |
-| 23/11/2026 | 81/81 | R$ 185.877,52 | 88 | 6 |
