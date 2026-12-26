@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 25/12/2026 às 15:46 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 26/12/2026 às 14:42 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,54 +19,54 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 8,3 s |
+| Duração | 7,6 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 208.074,67 |
-| Pedidos faturados | 110 |
-| Ticket médio | R$ 1.891,59 |
-| Estoque a preço de custo | R$ 285.128,57 |
-| Unidades em estoque | 2.858 |
-| Produtos abaixo do mínimo | 8 |
+| Faturamento do mês | R$ 208.717,51 |
+| Pedidos faturados | 117 |
+| Ticket médio | R$ 1.783,91 |
+| Estoque a preço de custo | R$ 272.844,28 |
+| Unidades em estoque | 2.641 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 6 |
-| Confirmado | 1 |
-| Separado | 5 |
-| Faturado | 5 |
-| Enviado | 9 |
-| Entregue | 291 |
-| Cancelado | 32 |
+| Rascunho | 3 |
+| Confirmado | 2 |
+| Separado | 3 |
+| Faturado | 3 |
+| Enviado | 6 |
+| Entregue | 314 |
+| Cancelado | 18 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Caixa de som portátil | 84 | R$ 34.622,09 | 44,1% |
-| Furadeira de impacto | 64 | R$ 27.875,68 | 34,5% |
-| Parafusadeira a bateria | 36 | R$ 16.043,75 | 31,8% |
-| Hub USB-C 7 em 1 Compacto azul | 137 | R$ 13.320,56 | 39,9% |
-| Teclado mecânico ABNT2 | 33 | R$ 13.065,13 | 31,6% |
+| Monitor LED 24 pol. Compacto azul | 34 | R$ 34.056,59 | 48,4% |
+| Furadeira de impacto | 98 | R$ 28.714,87 | 34,4% |
+| Monitor LED 24 pol. | 23 | R$ 17.125,23 | 44,7% |
+| Smartwatch esportivo | 35 | R$ 16.437,61 | 39,0% |
+| Jogo de panelas 5 peças | 28 | R$ 12.502,31 | 43,3% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Hub USB-C 7 em 1 Compacto azul | Acaba antes da reposição | 41 | 9 dias | 101 |
-| Teclado mecânico ABNT2 | Acaba antes da reposição | 2 | 2 dias | 31 |
-| Mouse sem fio Essencial | Acaba antes da reposição | 4 | 5 dias | 28 |
-| Bola de futebol | Acaba antes da reposição | 6 | 9 dias | 26 |
+| Caderno universitário 200 fls Essencial | Acaba antes da reposição | 2 | 0 dias | 217 |
+| Mouse sem fio Compacto cinza | Acaba antes da reposição | 5 | 3 dias | 37 |
+| Nível de bolha 40 cm | Acaba antes da reposição | 1 | 2 dias | 37 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 26/12/2026 | 81/81 | R$ 208.717,51 | 117 | 7 |
 | 25/12/2026 | 81/81 | R$ 208.074,67 | 110 | 8 |
 | 24/12/2026 | 81/81 | R$ 175.968,56 | 99 | 7 |
 | 23/12/2026 | 81/81 | R$ 193.101,80 | 89 | 7 |
@@ -96,4 +96,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 27/11/2026 | 81/81 | R$ 166.849,25 | 105 | 7 |
 | 26/11/2026 | 81/81 | R$ 161.629,50 | 94 | 7 |
 | 25/11/2026 | 81/81 | R$ 136.489,10 | 102 | 6 |
-| 24/11/2026 | 81/81 | R$ 156.433,38 | 101 | 8 |
