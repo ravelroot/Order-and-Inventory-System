@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 27/12/2026 às 15:07 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 28/12/2026 às 19:36 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,54 +19,55 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 16,1 s |
+| Duração | 11,5 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 184.399,93 |
-| Pedidos faturados | 110 |
-| Ticket médio | R$ 1.676,36 |
-| Estoque a preço de custo | R$ 254.983,97 |
-| Unidades em estoque | 2.767 |
-| Produtos abaixo do mínimo | 6 |
+| Faturamento do mês | R$ 214.557,16 |
+| Pedidos faturados | 106 |
+| Ticket médio | R$ 2.024,12 |
+| Estoque a preço de custo | R$ 237.492,96 |
+| Unidades em estoque | 2.635 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 2 |
-| Confirmado | 1 |
-| Separado | 2 |
-| Faturado | 5 |
-| Enviado | 11 |
-| Entregue | 296 |
-| Cancelado | 33 |
+| Rascunho | 8 |
+| Confirmado | 5 |
+| Separado | 1 |
+| Faturado | 2 |
+| Enviado | 10 |
+| Entregue | 302 |
+| Cancelado | 22 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Caixa de som portátil | 68 | R$ 25.949,00 | 53,9% |
-| Mochila de trilha 30 L | 87 | R$ 25.639,74 | 35,0% |
-| Smartwatch esportivo | 47 | R$ 22.265,15 | 44,6% |
-| Carregador turbo USB-C | 200 | R$ 14.054,21 | 35,3% |
-| Monitor LED 24 pol. Plus branco | 11 | R$ 9.848,90 | 29,7% |
+| Caixa de som portátil | 97 | R$ 30.038,24 | 39,3% |
+| Monitor LED 24 pol. Premium | 21 | R$ 19.527,90 | 44,4% |
+| Cafeteira elétrica | 69 | R$ 17.244,11 | 46,8% |
+| Webcam Full HD | 49 | R$ 16.303,68 | 38,5% |
+| Furadeira de impacto | 30 | R$ 13.754,70 | 35,5% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Carregador turbo USB-C | Acaba antes da reposição | 49 | 7 dias | 174 |
-| Detergente neutro 5 L | Acaba antes da reposição | 1 | 1 dias | 53 |
-| Papel sulfite A4 resma | Acaba antes da reposição | 5 | 4 dias | 46 |
-| Cafeteira elétrica | Acaba antes da reposição | 2 | 4 dias | 43 |
+| Nível de bolha 40 cm | Acaba antes da reposição | 5 | 2 dias | 78 |
+| Webcam Full HD | Acaba antes da reposição | 3 | 2 dias | 76 |
+| Fone de ouvido Bluetooth | Acaba antes da reposição | 4 | 4 dias | 33 |
+| Rodo 60 cm | Acaba antes da reposição | 3 | 13 dias | 9 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 28/12/2026 | 81/81 | R$ 214.557,16 | 106 | 7 |
 | 27/12/2026 | 81/81 | R$ 184.399,93 | 110 | 6 |
 | 26/12/2026 | 81/81 | R$ 208.717,51 | 117 | 7 |
 | 25/12/2026 | 81/81 | R$ 208.074,67 | 110 | 8 |
@@ -96,4 +97,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
 | 28/11/2026 | 81/81 | R$ 252.488,55 | 118 | 7 |
 | 27/11/2026 | 81/81 | R$ 166.849,25 | 105 | 7 |
-| 26/11/2026 | 81/81 | R$ 161.629,50 | 94 | 7 |
