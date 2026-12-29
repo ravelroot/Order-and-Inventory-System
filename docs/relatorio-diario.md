@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 28/12/2026 às 19:36 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 29/12/2026 às 17:04 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,54 +19,57 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 11,5 s |
+| Duração | 9,9 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 214.557,16 |
-| Pedidos faturados | 106 |
-| Ticket médio | R$ 2.024,12 |
-| Estoque a preço de custo | R$ 237.492,96 |
-| Unidades em estoque | 2.635 |
-| Produtos abaixo do mínimo | 7 |
+| Faturamento do mês | R$ 196.542,10 |
+| Pedidos faturados | 110 |
+| Ticket médio | R$ 1.786,75 |
+| Estoque a preço de custo | R$ 256.263,66 |
+| Unidades em estoque | 3.014 |
+| Produtos abaixo do mínimo | 6 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 8 |
-| Confirmado | 5 |
+| Rascunho | 2 |
+| Confirmado | 2 |
 | Separado | 1 |
-| Faturado | 2 |
-| Enviado | 10 |
-| Entregue | 302 |
-| Cancelado | 22 |
+| Faturado | 0 |
+| Enviado | 9 |
+| Entregue | 292 |
+| Cancelado | 43 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Caixa de som portátil | 97 | R$ 30.038,24 | 39,3% |
-| Monitor LED 24 pol. Premium | 21 | R$ 19.527,90 | 44,4% |
-| Cafeteira elétrica | 69 | R$ 17.244,11 | 46,8% |
-| Webcam Full HD | 49 | R$ 16.303,68 | 38,5% |
-| Furadeira de impacto | 30 | R$ 13.754,70 | 35,5% |
+| Jogo de panelas 5 peças | 115 | R$ 35.066,52 | 36,4% |
+| Smartwatch esportivo | 38 | R$ 30.845,98 | 51,8% |
+| Monitor LED 24 pol. Essencial cinza | 34 | R$ 23.328,00 | 46,5% |
+| Memória RAM 16 GB | 53 | R$ 15.117,74 | 27,8% |
+| Parafusadeira a bateria | 25 | R$ 10.823,38 | 45,1% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Nível de bolha 40 cm | Acaba antes da reposição | 5 | 2 dias | 78 |
-| Webcam Full HD | Acaba antes da reposição | 3 | 2 dias | 76 |
-| Fone de ouvido Bluetooth | Acaba antes da reposição | 4 | 4 dias | 33 |
-| Rodo 60 cm | Acaba antes da reposição | 3 | 13 dias | 9 |
+| Jogo de panelas 5 peças | Acaba antes da reposição | 48 | 12 dias | 97 |
+| Halteres 2 kg par | Acaba antes da reposição | 4 | 1 dias | 89 |
+| Marca-texto cx 6 | Acaba antes da reposição | 1 | 0 dias | 62 |
+| Corda de pular | Acaba antes da reposição | 4 | 3 dias | 52 |
+| SSD 480 GB | Acaba antes da reposição | 1 | 1 dias | 30 |
+| Suporte para notebook | Acaba antes da reposição | 6 | 8 dias | 22 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 29/12/2026 | 81/81 | R$ 196.542,10 | 110 | 6 |
 | 28/12/2026 | 81/81 | R$ 214.557,16 | 106 | 7 |
 | 27/12/2026 | 81/81 | R$ 184.399,93 | 110 | 6 |
 | 26/12/2026 | 81/81 | R$ 208.717,51 | 117 | 7 |
@@ -96,4 +99,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
 | 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
 | 28/11/2026 | 81/81 | R$ 252.488,55 | 118 | 7 |
-| 27/11/2026 | 81/81 | R$ 166.849,25 | 105 | 7 |
