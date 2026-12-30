@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 29/12/2026 às 17:04 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 30/12/2026 às 16:39 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,56 +19,53 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 9,9 s |
+| Duração | 8,7 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 196.542,10 |
-| Pedidos faturados | 110 |
-| Ticket médio | R$ 1.786,75 |
-| Estoque a preço de custo | R$ 256.263,66 |
-| Unidades em estoque | 3.014 |
-| Produtos abaixo do mínimo | 6 |
+| Faturamento do mês | R$ 227.682,71 |
+| Pedidos faturados | 119 |
+| Ticket médio | R$ 1.913,30 |
+| Estoque a preço de custo | R$ 305.090,27 |
+| Unidades em estoque | 3.001 |
+| Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
 
 | Etapa | Pedidos |
 |---|---:|
-| Rascunho | 2 |
-| Confirmado | 2 |
-| Separado | 1 |
+| Rascunho | 8 |
+| Confirmado | 5 |
+| Separado | 3 |
 | Faturado | 0 |
-| Enviado | 9 |
-| Entregue | 292 |
-| Cancelado | 43 |
+| Enviado | 6 |
+| Entregue | 302 |
+| Cancelado | 23 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Jogo de panelas 5 peças | 115 | R$ 35.066,52 | 36,4% |
-| Smartwatch esportivo | 38 | R$ 30.845,98 | 51,8% |
-| Monitor LED 24 pol. Essencial cinza | 34 | R$ 23.328,00 | 46,5% |
-| Memória RAM 16 GB | 53 | R$ 15.117,74 | 27,8% |
-| Parafusadeira a bateria | 25 | R$ 10.823,38 | 45,1% |
+| Monitor LED 24 pol. | 24 | R$ 28.845,60 | 45,2% |
+| Monitor LED 24 pol. Essencial branco | 24 | R$ 28.176,17 | 30,1% |
+| Caixa de som portátil | 55 | R$ 22.279,00 | 47,2% |
+| Mouse sem fio | 130 | R$ 13.641,23 | 49,0% |
+| Memória RAM 16 GB | 36 | R$ 12.996,00 | 48,2% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Jogo de panelas 5 peças | Acaba antes da reposição | 48 | 12 dias | 97 |
-| Halteres 2 kg par | Acaba antes da reposição | 4 | 1 dias | 89 |
-| Marca-texto cx 6 | Acaba antes da reposição | 1 | 0 dias | 62 |
-| Corda de pular | Acaba antes da reposição | 4 | 3 dias | 52 |
-| SSD 480 GB | Acaba antes da reposição | 1 | 1 dias | 30 |
-| Suporte para notebook | Acaba antes da reposição | 6 | 8 dias | 22 |
+| Etiquetas adesivas cx 1000 | Sem saldo | 0 | 0 dias | 34 |
+| Memória RAM 16 GB | Acaba antes da reposição | 1 | 1 dias | 41 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 30/12/2026 | 81/81 | R$ 227.682,71 | 119 | 7 |
 | 29/12/2026 | 81/81 | R$ 196.542,10 | 110 | 6 |
 | 28/12/2026 | 81/81 | R$ 214.557,16 | 106 | 7 |
 | 27/12/2026 | 81/81 | R$ 184.399,93 | 110 | 6 |
@@ -98,4 +95,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 02/12/2026 | 81/81 | R$ 129,00 | 1 | 6 |
 | 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
 | 29/11/2026 | 81/81 | R$ 210.348,17 | 113 | 7 |
-| 28/11/2026 | 81/81 | R$ 252.488,55 | 118 | 7 |
