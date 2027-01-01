@@ -7,7 +7,7 @@
 
 # Relatório diário
 
-Gerado automaticamente em 31/12/2026 às 16:56 (horário de Brasília) pelo GitHub Actions.
+Gerado automaticamente em 01/01/2027 às 16:57 (horário de Brasília) pelo GitHub Actions.
 
 A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com uma semente diferente, para mostrar o sistema funcionando de ponta a ponta.
 
@@ -19,17 +19,17 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Testes que passaram | 81 |
 | Testes com falha | 0 |
 | Testes ignorados | 1 |
-| Duração | 10,6 s |
+| Duração | 8,2 s |
 
 ## Operação simulada do mês
 
 | Indicador | Valor |
 |---|---|
-| Faturamento do mês | R$ 203.572,51 |
-| Pedidos faturados | 111 |
-| Ticket médio | R$ 1.833,99 |
-| Estoque a preço de custo | R$ 330.666,10 |
-| Unidades em estoque | 2.929 |
+| Faturamento do mês | R$ 2.763,38 |
+| Pedidos faturados | 3 |
+| Ticket médio | R$ 921,13 |
+| Estoque a preço de custo | R$ 317.295,64 |
+| Unidades em estoque | 2.906 |
 | Produtos abaixo do mínimo | 7 |
 
 ### Pedidos por etapa
@@ -37,39 +37,36 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | Etapa | Pedidos |
 |---|---:|
 | Rascunho | 4 |
-| Confirmado | 3 |
-| Separado | 4 |
-| Faturado | 1 |
+| Confirmado | 5 |
+| Separado | 1 |
+| Faturado | 4 |
 | Enviado | 5 |
-| Entregue | 287 |
-| Cancelado | 45 |
+| Entregue | 289 |
+| Cancelado | 42 |
 
 ### Mais vendidos em 30 dias
 
 | Produto | Unidades | Receita | Margem |
 |---|---:|---:|---:|
-| Webcam Full HD | 138 | R$ 32.815,02 | 31,6% |
-| Smartwatch esportivo | 58 | R$ 29.006,59 | 46,0% |
-| Suporte para notebook | 71 | R$ 11.172,15 | 45,7% |
-| Memória RAM 16 GB | 35 | R$ 10.603,58 | 35,8% |
-| Memória RAM 16 GB Essencial | 30 | R$ 10.257,83 | 33,3% |
+| Memória RAM 16 GB Essencial azul | 87 | R$ 29.141,36 | 41,2% |
+| Webcam Full HD | 81 | R$ 19.235,11 | 35,1% |
+| Jogo de chaves 40 peças | 97 | R$ 17.950,24 | 36,4% |
+| Monitor LED 24 pol. Essencial preto | 12 | R$ 15.202,80 | 52,7% |
+| Smartwatch esportivo | 23 | R$ 14.728,28 | 32,7% |
 
 ### Reposição sugerida
 
 | Produto | Situação | Disponível | Cobertura | Comprar |
 |---|---|---:|---:|---:|
-| Parafusadeira a bateria | Sem saldo | 0 | 0 dias | 39 |
-| Luvas nitrílicas cx 100 | Acaba antes da reposição | 15 | 4 dias | 95 |
-| Cafeteira elétrica | Acaba antes da reposição | 4 | 3 dias | 61 |
-| Toalha de banho | Acaba antes da reposição | 1 | 3 dias | 39 |
-| Papel sulfite A4 resma | Acaba antes da reposição | 4 | 4 dias | 33 |
-| Hub USB-C 7 em 1 | Acaba antes da reposição | 5 | 8 dias | 31 |
-| Jogo de panelas 5 peças | Acaba antes da reposição | 2 | 8 dias | 20 |
+| Webcam Full HD | Acaba antes da reposição | 2 | 1 dias | 68 |
+| Bola de futebol | Acaba antes da reposição | 3 | 6 dias | 26 |
+| Parafusadeira a bateria | Acaba antes da reposição | 1 | 10 dias | 12 |
 
 ## Histórico (últimos 30 dias)
 
 | Data | Testes OK | Faturamento do mês | Pedidos faturados | Abaixo do mínimo |
 |---|---:|---:|---:|---:|
+| 01/01/2027 | 81/81 | R$ 2.763,38 | 3 | 7 |
 | 31/12/2026 | 81/81 | R$ 203.572,51 | 111 | 7 |
 | 30/12/2026 | 81/81 | R$ 227.682,71 | 119 | 7 |
 | 29/12/2026 | 81/81 | R$ 196.542,10 | 110 | 6 |
@@ -99,4 +96,3 @@ A operação abaixo é **simulada com dados fictícios**, gerados a cada dia com
 | 04/12/2026 | 18/81 | R$ 34.766,09 | 16 | 7 |
 | 03/12/2026 | 81/81 | R$ 3.629,09 | 5 | 7 |
 | 02/12/2026 | 81/81 | R$ 129,00 | 1 | 6 |
-| 30/11/2026 | 81/81 | R$ 262.684,32 | 125 | 6 |
